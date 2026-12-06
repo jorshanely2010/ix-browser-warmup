@@ -1,0 +1,6 @@
+pyautogui>=0.9.54
+pyperclip>=1.8.2
+
+# Windows only: UI Automation, and process names for the focus check.
+pywinauto>=0.6.8; sys_platform == "win32"
+psutil>=5.9; sys_platform == "win32"
