@@ -1,0 +1,11 @@
+# The run's own log: it names profiles, queries and the pages they landed on.
+warmup_log.txt
+
+# Local environment and tooling.
+.venv/
+__pycache__/
+*.py[cod]
+.freebuff/
+
+# macOS
+.DS_Store
