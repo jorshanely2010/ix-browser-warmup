@@ -113,5 +113,8 @@ Everything OS-specific is behind six functions — `adopt_frontmost`, `page_stat
 
 ## Licence
 
-No licence file yet — all rights reserved by default. Add one if you want others
-to reuse this.
+[MIT](LICENSE) © jorshanely2010.
+
+Use it, change it, ship it, sell it — just keep the copyright notice and the
+warranty disclaimer with it. The licence covers this code, not the sites it
+visits: nothing here grants you any right to automate a particular service.
